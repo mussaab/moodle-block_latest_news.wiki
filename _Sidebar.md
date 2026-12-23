@@ -1,4 +1,4 @@
-### Latest News
+### Sitastic News
 
 **Start**
 

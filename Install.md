@@ -2,7 +2,7 @@ You need to be an administrator of the Moodle site, which must run **Moodle 5.0 
 
 ## Upload the ZIP file
 
-1. Download `block_latest_news-….zip` from the [latest release](https://github.com/mussaab/moodle-block_latest_news/releases/latest). Do not unzip it.
+1. Download `block_sitastic_news-….zip` from the [latest release](https://github.com/mussaab/moodle-block_latest_news/releases/latest). Do not unzip it.
 2. In Moodle, open **Site administration > Plugins > Install plugins**.
 3. Drop the ZIP file in the box and select **Install plugin from the ZIP file**.
 4. Follow the steps on screen until Moodle says the upgrade is complete.
@@ -13,13 +13,17 @@ You need to be an administrator of the Moodle site, which must run **Moodle 5.0 
 <details>
 <summary><b>Install from the command line instead</b></summary>
 
-Unzip the file so the block is in `blocks/latest_news` (from Moodle 5.1 on: `public/blocks/latest_news`), then run this from the Moodle folder:
+Unzip the file so the block is in `blocks/sitastic_news` (from Moodle 5.1 on: `public/blocks/sitastic_news`), then run this from the Moodle folder:
 
 ```
 php admin/cli/upgrade.php
 ```
 
 </details>
+
+## Moving from Latest News 1.x
+
+Version 2.0.0 has a new name inside Moodle, so Moodle treats it as a new plugin. Install it, add the block again where you need it, then uninstall the old **Latest News** plugin.
 
 ---
 

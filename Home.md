@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/banner.png" alt="Latest News, a Moodle block. User guide">
+<img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/banner.png" alt="Sitastic News, a Moodle block. User guide">
 
-**Latest News** shows course announcements, blog posts or courses in a Moodle block, in 35 different views. It fits a narrow sidebar as well as a full page, and every view is set up without writing any code.
+**Sitastic News** shows course announcements, blog posts or courses in a Moodle block, in 35 different views. It fits a narrow sidebar as well as a full page, and every view is set up without writing any code.
 
 <table>
 <tr><td width="33%" valign="top"><h3>📦 <a href="https://github.com/mussaab/moodle-block_latest_news/wiki/Install">Install</a></h3>Get the ZIP file and add the block to your Moodle site.</td><td width="33%" valign="top"><h3>🚀 <a href="https://github.com/mussaab/moodle-block_latest_news/wiki/Add-your-first-block">Add your first block</a></h3>From an empty page to your first news in three steps.</td><td width="33%" valign="top"><h3>🖼️ <a href="https://github.com/mussaab/moodle-block_latest_news/wiki/Choose-a-view">Choose a view</a></h3>See all 35 views and find the one that fits.</td></tr>

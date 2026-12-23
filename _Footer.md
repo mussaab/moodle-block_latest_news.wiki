@@ -1,1 +1,1 @@
-Latest News for Moodle · [Code](https://github.com/mussaab/moodle-block_latest_news) · [Report a problem](https://github.com/mussaab/moodle-block_latest_news/issues) · Pictures use invented stories and people.
+Sitastic News for Moodle · [Code](https://github.com/mussaab/moodle-block_latest_news) · [Report a problem](https://github.com/mussaab/moodle-block_latest_news/issues) · Pictures use invented stories and people.
