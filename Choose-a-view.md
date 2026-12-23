@@ -91,7 +91,7 @@ Playful ways to change slides. The pictures show them at rest.
 
 ## Moving views
 
-Everything that moves has a pause button, and sliders also have previous and next buttons. For people who ask their device for less motion, nothing starts by itself.
+Everything that moves has pause, previous and next buttons. For people who ask their device for less motion, nothing starts by itself.
 
 ---
 

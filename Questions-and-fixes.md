@@ -33,7 +33,7 @@ Your device may be set to reduce motion. Select the play button to start the sli
 <details>
 <summary><b>I do not see a “New” label</b></summary>
 
-The label counts from the day the item was published. Older items do not get it. Small sliders and tickers never show it.
+The label counts from the day the item was published. Editing an item does not make it new again. Older items do not get it. Small sliders and tickers never show it.
 
 </details>
 

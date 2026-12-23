@@ -5,7 +5,7 @@
 | **Block title** | The heading. Leave it blank to use “Latest News”. |
 | **Display Dates** | Shows when each item was published, or when a course was created. |
 | **Display Author** | Shows who wrote each item. Courses show their category. |
-| **Number of Items to Display** | The most items to show. Some layouts have a fixed number of places. |
+| **Number of Items to Display** | The most items to show. Some views show fewer: Spotlight 1, 2×2 grid and the hero views with cards 4, Lead story 5, Hero mosaic 6. |
 | **Summary**, **Topic label**, **Mark as new for**, **Pinned announcements first**, **Link to all items** | See [Magazine details](https://github.com/mussaab/moodle-block_latest_news/wiki/Magazine-details). |
 | **Slides visible at once** | How many items a Slide or Ticker shows together. |
 | **Image height** | 30 to 2000 pixels. Leave it blank for the best size for each view. |
