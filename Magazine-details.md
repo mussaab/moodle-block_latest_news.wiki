@@ -4,7 +4,7 @@ Five options make the block feel more like a news site. They are all off until y
 > These options need version 1.1.0 or later. If you do not see them in the settings, update the block.
 
 <table>
-<tr><td width="50%" valign="top"><b>Without</b><br><img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/magazine-before.png" alt="Thumbnail list without magazine details"></td><td width="50%" valign="top"><b>With all five on</b><br><img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/magazine-after.png" alt="The same list with labels, summaries and a View all link"></td></tr>
+<tr><td width="50%" valign="top"><b>Without</b><br><img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_sitastic_news/images/magazine-before.png" alt="Thumbnail list without magazine details"></td><td width="50%" valign="top"><b>With all five on</b><br><img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_sitastic_news/images/magazine-after.png" alt="The same list with labels, summaries and a View all link"></td></tr>
 </table>
 
 | Setting | What it does | What you need |
@@ -19,11 +19,11 @@ Five options make the block feel more like a news site. They are all off until y
 
 Layouts with one large story show the summary there, and labels on every story.
 
-<img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/hero-magazine.png" alt="Hero layout with labels and a summary" width="820">
+<img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_sitastic_news/images/hero-magazine.png" alt="Hero layout with labels and a summary" width="820">
 
 > [!TIP]
 > Summaries and labels are left out where there is no room: small sliders, tickers, 3D effects, Text only and Image only.
 
 ---
 
-← [Choose what to show](https://github.com/mussaab/moodle-block_latest_news/wiki/Choose-what-to-show) &nbsp;·&nbsp; [Settings reference](https://github.com/mussaab/moodle-block_latest_news/wiki/Settings-reference) →
+← [Choose what to show](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Choose-what-to-show) &nbsp;·&nbsp; [Settings reference](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Settings-reference) →

@@ -2,7 +2,7 @@ You need to be an administrator of the Moodle site, which must run **Moodle 5.0 
 
 ## Upload the ZIP file
 
-1. Download `block_sitastic_news-….zip` from the [latest release](https://github.com/mussaab/moodle-block_latest_news/releases/latest). Do not unzip it.
+1. Download `block_sitastic_news-….zip` from the [latest release](https://github.com/mussaab/moodle-block_sitastic_news/releases/latest). Do not unzip it.
 2. In Moodle, open **Site administration > Plugins > Install plugins**.
 3. Drop the ZIP file in the box and select **Install plugin from the ZIP file**.
 4. Follow the steps on screen until Moodle says the upgrade is complete.
@@ -27,4 +27,4 @@ Version 2.0.0 has a new name inside Moodle, so Moodle treats it as a new plugin.
 
 ---
 
-← [Home](https://github.com/mussaab/moodle-block_latest_news/wiki/Home) &nbsp;·&nbsp; [Add your first block](https://github.com/mussaab/moodle-block_latest_news/wiki/Add-your-first-block) →
+← [Home](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Home) &nbsp;·&nbsp; [Add your first block](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Add-your-first-block) →

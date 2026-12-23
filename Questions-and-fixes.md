@@ -60,11 +60,11 @@ It is tested with Boost, the standard Moodle theme. Themes based on Boost should
 
 ## Still stuck?
 
-[Report a problem](https://github.com/mussaab/moodle-block_latest_news/issues) and include your Moodle version, the view you chose, and what you expected to see.
+[Report a problem](https://github.com/mussaab/moodle-block_sitastic_news/issues) and include your Moodle version, the view you chose, and what you expected to see.
 
 > [!CAUTION]
 > Reports are public. Leave out names, pictures of people and other private details.
 
 ---
 
-← [Settings reference](https://github.com/mussaab/moodle-block_latest_news/wiki/Settings-reference)
+← [Settings reference](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Settings-reference)

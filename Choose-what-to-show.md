@@ -23,4 +23,4 @@ If your site uses display periods for forum posts, an announcement appears in th
 
 ---
 
-← [Choose a view](https://github.com/mussaab/moodle-block_latest_news/wiki/Choose-a-view) &nbsp;·&nbsp; [Magazine details](https://github.com/mussaab/moodle-block_latest_news/wiki/Magazine-details) →
+← [Choose a view](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Choose-a-view) &nbsp;·&nbsp; [Magazine details](https://github.com/mussaab/moodle-block_sitastic_news/wiki/Magazine-details) →
