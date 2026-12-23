@@ -1,5 +1,3 @@
-# 📦 Install
-
 You need to be an administrator of the Moodle site, which must run **Moodle 5.0 or later**.
 
 ## Upload the ZIP file

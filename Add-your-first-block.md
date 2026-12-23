@@ -1,5 +1,3 @@
-# 🚀 Add your first block
-
 ### 1. Add the block
 
 Open a course, the site home page or your Dashboard, and turn on **Edit mode**. Open the block drawer, select **Add a block**, then **Latest News**.

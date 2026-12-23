@@ -1,5 +1,3 @@
-# ⚙️ Settings reference
-
 ## Block Settings
 
 | Setting | What it does |

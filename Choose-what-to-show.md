@@ -1,5 +1,3 @@
-# 📰 Choose what to show
-
 Open the **Content Type to Display** section of the block settings.
 
 | Choice | What appears | Good to know |

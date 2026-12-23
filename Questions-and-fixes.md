@@ -1,5 +1,3 @@
-# 💡 Questions and fixes
-
 <details>
 <summary><b>The block says “No announcements to display.”</b></summary>
 

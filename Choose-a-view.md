@@ -1,5 +1,3 @@
-# 🖼️ Choose a view
-
 There are 35 views. You pick one in the **Transition** section of the block settings, and you can change it at any time.
 
 ## Quick picks

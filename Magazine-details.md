@@ -1,5 +1,3 @@
-# ✨ Magazine details
-
 Five options make the block feel more like a news site. They are all off until you turn them on.
 
 > [!NOTE]
