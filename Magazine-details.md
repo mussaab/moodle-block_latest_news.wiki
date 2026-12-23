@@ -1,7 +1,7 @@
 Five options make the block feel more like a news site. They are all off until you turn them on.
 
 > [!NOTE]
-> These options are part of the version after 1.0.0. If you do not see them in the settings, update the block when that version is released.
+> These options need version 1.1.0 or later. If you do not see them in the settings, update the block.
 
 <table>
 <tr><td width="50%" valign="top"><b>Without</b><br><img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/magazine-before.png" alt="Thumbnail list without magazine details"></td><td width="50%" valign="top"><b>With all five on</b><br><img src="https://raw.githubusercontent.com/wiki/mussaab/moodle-block_latest_news/images/magazine-after.png" alt="The same list with labels, summaries and a View all link"></td></tr>
