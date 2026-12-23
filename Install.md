@@ -21,9 +21,9 @@ php admin/cli/upgrade.php
 
 </details>
 
-## Moving from Latest News 1.x
+## Moving from Latest News
 
-Version 2.0.0 has a new name inside Moodle, so Moodle treats it as a new plugin. Install it, add the block again where you need it, then uninstall the old **Latest News** plugin.
+This plugin was called **Latest News** before. It has a new name inside Moodle, so Moodle treats it as a new plugin. Install it, add the block again where you need it, then uninstall the old **Latest News** plugin.
 
 ---
 
